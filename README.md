@@ -93,7 +93,6 @@ export PATH=$JAVA_HOME/bin:$PATH
 
 输出 APK：`app/build/outputs/apk/debug/app-debug.apk`
 
-## 免责声明
+## 声明
 
-- 本应用仅供学习交流之用，不得用于非法活动
-- 用户应尊重版权，禁止非法使用或传播本应用
+- 本应用为AI生成（包括除本段外的Readme以上部分），没什么参考价值
